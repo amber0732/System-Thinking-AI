@@ -1,0 +1,15 @@
+﻿# Python environment & cache
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Node environment & frontend builds
+node_modules/
+dist/
+build/
+.eslintcache
+
+# Logs and system traces
+logs/
+*.log

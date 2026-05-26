@@ -1,0 +1,2 @@
+The early termination fee for this contract is $5,000
+This is a test document for the compliance analyzer.
